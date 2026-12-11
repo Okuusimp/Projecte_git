@@ -55,5 +55,7 @@ while (f == false) {
     }
 } System.out.println("Proves per al github");
 
+System.out.println("Hola ARA ESTIC FENT LA SEGON activtat de github i demanava fer un cavi axi dons esitc afeigint aixo :) ");
+
 pre.close();
 }}
