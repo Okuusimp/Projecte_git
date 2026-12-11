@@ -54,6 +54,7 @@ while (f == false) {
         System.out.println("Coordenada incorrecta. Introdueix una coordenada entre A1 i D4.");
     }
 } System.out.println("Proves per al github");
+System.out.println("Més proves pel github");
 
 pre.close();
 }}
